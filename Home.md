@@ -39,12 +39,12 @@ http://scikit-learn.org/stable/documentation.html
 
 * Examples should go into Examples field not in main documentation 
 * Functions should have meaningful names
-** Maybe indicating the main method? At least in the examples
+    * Maybe indicating the main method? At least in the examples
 * Does not need to cite the same references in the module twice or more
 * Documentation should have a short introductory sentence 
 * Module should have introduction at the top
 * Authors contribution, should be on module top, example see current_source_density
-** Should describe who did what in a sentence 
+    * Should describe who did what in a sentence 
 * Import order, from general (e.g. Python intern modules) to external dependencies to elephant, put from … import … on top 
 * Use full names when import … as (exclude standardized names e.g. pq, np) 
 * n_xxx is alright if n is the number of xxx 
