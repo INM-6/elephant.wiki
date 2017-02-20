@@ -11,8 +11,8 @@ http://scikit-learn.org/stable/documentation.html
 
 ## Function Parameters ##
 * Functions should allow only 1 AnalogSignal as input and not a list of AnalogSignals, unless
-** The function works on AnalogSignals of different lenths AND
-** The function can't b replaced by [f(_) for _ in list] or sum([f(_) for _ in list])
+    * The function works on AnalogSignals of different lenths AND
+    * The function can't b replaced by [f(_) for _ in list] or sum([f(_) for _ in list])
 * Write 'spiketrains' or 'spiketrain' instead of 'sts' or 'st'
 * Use 'binsize' instead of 'bin_size'
 * Write full names 
